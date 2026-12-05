@@ -50,12 +50,13 @@
 
 ## 오픈소스 기여
 
-- 병합: [shanselman/gputaskman #145](https://github.com/shanselman/gputaskman/pull/145) — GPU 작업 관리자. Windows 10 22H2와 RTX 2080 SUPER에서 직접 돌려 본 확인 기록을 문서에 추가
+- 병합
+  - [KnifeLemon/Filee #2048](https://github.com/KnifeLemon/Filee/pull/2048) — 파일 변환기. 글꼴을 설치해도 프로그램을 다시 켜기 전까지 계속 "없음"으로 나오던 문제 수정
+  - [shanselman/gputaskman #162](https://github.com/shanselman/gputaskman/pull/162) — GPU 작업 관리자. GPU마다 VRAM 줄의 남은 양·공유 메모리 표시 위치가 어긋나던 문제 수정
+  - [krezio/roomy #25](https://github.com/krezio/roomy/pull/25) — C 드라이브 정리 프로그램. 스캔 결과 문구가 틀리게 나오던 문제 수정
+  - [shanselman/gputaskman #145](https://github.com/shanselman/gputaskman/pull/145) — Windows 10 22H2와 RTX 2080 SUPER에서 직접 돌려 본 확인 기록을 문서에 추가
 - 리뷰 대기
   - [turkerdev/fastify-type-provider-zod #331](https://github.com/turkerdev/fastify-type-provider-zod/pull/331) — API 문서를 만들 때 응답의 headers·example 같은 필드가 빠지던 문제 수정
-  - [remotion-dev/remotion #13781](https://github.com/remotion-dev/remotion/pull/13781) — Lambda 단위 테스트가 테스트를 돌린 PC의 임시 폴더(/tmp)를 지울 수 있던 문제 수정
-  - [shanselman/gputaskman #162](https://github.com/shanselman/gputaskman/pull/162) — GPU마다 VRAM 줄의 남은 양·공유 메모리 표시 위치가 어긋나던 문제 수정
-  - [krezio/roomy #25](https://github.com/krezio/roomy/pull/25) — C 드라이브 정리 프로그램의 스캔 결과 문구가 틀리게 나오던 문제 수정
 
 ## 리썰 컴퍼니 모드
 
