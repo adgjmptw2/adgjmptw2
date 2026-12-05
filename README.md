@@ -52,6 +52,7 @@
 
 - 병합
   - [KnifeLemon/Filee #2048](https://github.com/KnifeLemon/Filee/pull/2048) — 파일 변환기. 글꼴을 설치해도 프로그램을 다시 켜기 전까지 계속 "없음"으로 나오던 문제 수정
+  - [KnifeLemon/Filee #2075](https://github.com/KnifeLemon/Filee/pull/2075) — #2048 후속. 변환 두 개가 동시에 돌 때 생길 수 있는 경쟁 조건 3가지 수정, 없는 글꼴이 든 문서가 이어져도 글꼴 목록은 3초에 한 번만 다시 읽게 함
   - [shanselman/gputaskman #162](https://github.com/shanselman/gputaskman/pull/162) — GPU 작업 관리자. GPU마다 VRAM 줄의 남은 양·공유 메모리 표시 위치가 어긋나던 문제 수정
   - [krezio/roomy #25](https://github.com/krezio/roomy/pull/25) — C 드라이브 정리 프로그램. 스캔 결과 문구가 틀리게 나오던 문제 수정
   - [shanselman/gputaskman #145](https://github.com/shanselman/gputaskman/pull/145) — Windows 10 22H2와 RTX 2080 SUPER에서 직접 돌려 본 확인 기록을 문서에 추가
